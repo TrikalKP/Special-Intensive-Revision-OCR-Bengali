@@ -1,5 +1,5 @@
 # Special-Intensive-Revision-OCR-Bengali
-The Electoral Rolls of 2002 are not searchable. These scripts, thanks to Tesseract and ocrmypdf, make it possible. Works only for West Bengal SIR and other bengali+english language documents.
+The Electoral Rolls of 2002 are not searchable. This script, thanks to Google Gemini, Tesseract, ocrmypdf and a little bit from my end, make searching easy. Works only for West Bengal SIR and other bengali+english language documents. 
 
 # What do I need to use it?
 You would need to use Linux to use this script. The script also uses tesseract and ocrmypdf, so install them to your system.
