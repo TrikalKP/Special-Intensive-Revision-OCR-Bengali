@@ -4,6 +4,12 @@ The Electoral Rolls of 2002 are not searchable. These scripts, thanks to Tessera
 # What do I need to use it?
 You would need to use Linux to use this script. The script also uses tesseract and ocrmypdf, so install them to your system.
 
+I am using antiX Linux and have used the following commands to install the necessary tools:
+
+```
+sudo apt install ocrmypdf tesseract-ocr-ben tesseract-ocr-script-ben tesseract-ocr-eng
+```
+
 # How to use
 1. Put all your pdfs containing the electoral rolls in one folder. (Suggestion: Name the pdf files well)
 2. Download the zip file (see top right corner) and unzip it.
