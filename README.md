@@ -7,7 +7,7 @@ You would need to use Linux to use this script. The script also uses tesseract a
 I am using antiX Linux and have used the following commands to install the necessary tools:
 
 ```
-sudo apt install ocrmypdf tesseract-ocr-ben tesseract-ocr-script-ben tesseract-ocr-eng
+sudo apt install ocrmypdf tesseract-ocr-ben tesseract-ocr-script-beng tesseract-ocr-eng
 ```
 
 # How to use
